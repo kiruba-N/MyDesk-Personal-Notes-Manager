@@ -84,6 +84,10 @@ CLOUDINARY_API_SECRET=your_api_secret
 # Add other required email configuration variables
 EMAIL_USER=your_email_id
 EMAIL_PASS=your_email_pass
+
+ADMIN_NAME=admin_name
+ADMIN_EMAIL=admin_mail
+ADMIN_PASSWORD=admin_password
 ```
 
 Replace the placeholder values with your actual credentials. Keep your `.env` file private and never upload it to GitHub.
