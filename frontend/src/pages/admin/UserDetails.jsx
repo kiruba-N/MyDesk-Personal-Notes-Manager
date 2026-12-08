@@ -34,7 +34,7 @@ function UserDetails() {
         console.error("Fetch User Details Error:", err);
         setError(
           err.response?.data?.message ||
-            "Failed to load user details."
+          "Failed to load user details."
         );
       })
       .finally(() => {
@@ -58,7 +58,7 @@ function UserDetails() {
 
       setError(
         err.response?.data?.message ||
-          "Failed to load user details."
+        "Failed to load user details."
       );
     } finally {
       setLoading(false);
@@ -139,8 +139,18 @@ function UserDetails() {
         {/* Profile Header */}
         <div className="flex flex-col gap-3 border-b border-[#E2E8F0] p-5 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-50 text-blue-600">
-              <UserRound size={24} />
+            <div className="h-12 w-12 shrink-0 overflow-hidden rounded-full border border-[#E2E8F0] bg-blue-50">
+              {user.profilePicture ? (
+                <img
+                  src={user.profilePicture}
+                  alt={user.fullName}
+                  className="h-full w-full object-cover"
+                />
+              ) : (
+                <div className="flex h-full w-full items-center justify-center text-lg font-semibold text-blue-600">
+                  {user.fullName?.charAt(0)?.toUpperCase() || "U"}
+                </div>
+              )}
             </div>
 
             <div>
