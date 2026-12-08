@@ -46,7 +46,7 @@ function Dashboard() {
     deleteErrorMessage: "Unable to delete note.",
   });
 
-  const [now] = useState(() => Date.now());
+  const now = Date.now();
   const [editingNote, setEditingNote] = useState(null);
   const [deletingNote, setDeletingNote] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
